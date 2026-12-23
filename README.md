@@ -11,7 +11,7 @@
 - **[Minecraft](https://github.com/FrvrRoyals/Modlists/blob/master/minecraft/modlist.md)**
 - **[Subnautica 2](https://github.com/FrvrRoyals/Modlists/blob/master/subnautica-2/modlist.md)**
 
-If you happen to encounter any issues, please leave a report using the GitHub issues page.
+For any feedback and/or issues, please leave a comment/report using the GitHub issues page.
 
 # Join my Discord Community!<br/>
 https://discord.gg/ywwvZ66QbX
