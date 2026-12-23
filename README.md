@@ -3,7 +3,7 @@
 ### Released
 
 - **[Ghost Recon Breakpoint](https://github.com/FrvrRoyals/Modlists/blob/master/ghost-recon-breakpoint/modlist.md)**
-- **[Metal Gear Solid V](https://github.com/FrvrRoyals/Modlists/blob/master/mgsv/modlist.md)**
+- **[Metal Gear Solid V](https://github.com/FrvrRoyals/Modlists/blob/master/metal-gear-solid-v/modlist.md)**
 
 ### Planned / Work in Progress
 
