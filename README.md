@@ -13,5 +13,5 @@
 
 For any feedback and/or issues, please leave a comment/report using the GitHub issues page.
 
-# Join my Discord Community!<br/>
+## Join my Discord Community!<br/>
 https://discord.gg/ywwvZ66QbX
